@@ -1,0 +1,13 @@
+@import 'tailwindcss';
+
+/* Global styles */
+html, body {
+	color: #333;
+	background-color: #1A1A1A;
+}
+
+/* Ensure all pages inherit proper styling */
+#svelte {
+	min-height: 100vh;
+	background-color: #1A1A1A;
+}
